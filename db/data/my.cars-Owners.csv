@@ -1,0 +1,6 @@
+ID,name,city,createdAt,createdBy,modifiedAt,modifiedBy
+19422735-afd9-4c22-8818-0c31dbc8c1cb,name-19422735,city-19422735,2001-04-23T00:00:00.000Z,createdBy.bkaof@example.org,2000-02-02T00:00:00.000Z,modifiedBy.bkaof@example.com
+19422736-db98-4b3a-a7d9-d66524f96815,name-19422736,city-19422736,2010-10-16T00:00:00.000Z,createdBy.bkaog@example.com,2010-05-06T00:00:00.000Z,modifiedBy.bkaog@example.com
+19422737-17c0-4cd1-9bc7-6ef8c97faf48,name-19422737,city-19422737,2022-03-06T00:00:00.000Z,createdBy.bkaoh@example.net,2011-12-28T00:00:00.000Z,modifiedBy.bkaoh@example.com
+19422738-19d7-440c-ac7c-9d91e526a48b,name-19422738,city-19422738,2017-12-07T00:00:00.000Z,createdBy.bkaoi@example.net,2017-07-23T00:00:00.000Z,modifiedBy.bkaoi@example.net
+19422739-9b4c-4b07-8400-09c703b59923,name-19422739,city-19422739,2008-10-09T00:00:00.000Z,createdBy.bkaoj@example.com,2009-07-03T00:00:00.000Z,modifiedBy.bkaoj@example.net

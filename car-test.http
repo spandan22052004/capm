@@ -1,0 +1,59 @@
+POST http://localhost:4004/odata/v4/car/Owners
+Content-Type: application/json
+
+{
+  "name": "Spandan Das",
+  "city": "Kolkata",
+  "cars": [
+    { "brand": "Tata", "model": "Sierra", "price": 1200000 },
+    { "brand": "Maruti", "model": "Suzuki", "price": 3500000 }
+  ]
+}
+
+###
+GET http://localhost:4004/odata/v4/car/Owners?$expand=cars
+
+###
+POST http://localhost:4004/odata/v4/car/Cars
+Content-Type: application/json
+
+{
+  "brand": "Tata",
+  "model": "Nexon",
+  "price": 1500000,
+  "registration": {
+    "regNumber": "KA01AB1234",
+    "regDate": "2025-01-10"
+  }
+}
+
+
+###
+GET http://localhost:4004/odata/v4/car/Cars?$expand=registration
+
+###
+POST http://localhost:4004/odata/v4/car/Features
+Content-Type: application/json
+
+{
+  "name": "Sunroof"
+}
+
+###
+POST http://localhost:4004/odata/v4/car/CarFeatures
+Content-Type: application/json
+
+{
+  "car_ID": "02ca01f8-8a30-4c39-b2fd-51d1dffb1a32",
+  "feature_ID": "546db0ea-2a4d-4221-b5ed-4becee8d2014"
+}
+
+
+###
+GET http://localhost:4004/odata/v4/car/Cars?$expand=carFeatures($expand=feature)
+
+
+###
+DELETE http://localhost:4004/odata/v4/car/Owners(a2d139df-d696-4631-bf25-e2b71f0780ae)
+
+

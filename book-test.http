@@ -1,0 +1,56 @@
+POST http://localhost:4004/odata/v4/book-store/Authors
+Content-Type: application/json
+
+{
+  "name": "Ruskin Bond",
+  "isFrom": "India",
+  "renownedBooks": [
+    { "title": "The common eye" }
+  ]
+}
+
+###
+
+POST http://localhost:4004/odata/v4/book-store/Books
+Content-Type: application/json
+
+{
+  "title": "Wanderlust Adv",
+  "stock": 23,
+  "price": 389,
+  "quantity": 5,
+  "author_ID": "29d3f266-61a1-4b8a-9c4f-9b69d6c6bc64"
+}
+
+
+###
+GET http://localhost:4004/odata/v4/book-store/Books
+
+
+###
+
+GET http://localhost:4004/odata/v4/book-store/Books?$expand=author($expand=renownedBooks)
+
+###
+GET http://localhost:4004/odata/v4/book-store/Authors
+
+
+###
+
+PATCH http://localhost:4004/odata/v4/book-store/Books/6645e44b-5651-4c8a-baa4-3f779d427e23
+Content-Type: application/json
+
+{
+  "stock": 5
+}
+
+
+
+### 
+
+DELETE http://localhost:4004/odata/v4/book-store/Books/
+
+
+
+
+

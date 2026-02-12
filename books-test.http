@@ -1,0 +1,33 @@
+GET http://localhost:4004/odata/v4/book/Books
+
+
+###
+POST http://localhost:4004/odata/v4/book/Books
+Content-Type: application/json
+
+{
+    "title":"express js",
+    "price":200
+}
+
+###
+
+POST http://localhost:4004/odata/v4/book/addSampleBook
+
+
+###
+GET http://localhost:4004/odata/v4/book/totalBooks
+
+
+###
+POST http://localhost:4004/odata/v4/book/BooksExp(19771761-d5d6-4d0b-81c7-b2abdf3772b1)/applyDiscount
+Content-Type: application/json
+
+{
+    "percent":59
+}
+
+
+###
+
+GET http://localhost:4004/odata/v4/book/BooksExp(19771761-d5d6-4d0b-81c7-b2abdf3772b1)/isExpensive()
