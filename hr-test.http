@@ -1,0 +1,60 @@
+POST http://localhost:4004/odata/v4/hr/Employees
+Content-Type: application/json
+
+{
+  "empID": 1,
+  "name": "Spandan",
+  "email": "spandan@gmail.com",
+  "salary": 60000,
+  "age": 25,
+  "address_street": "MG Road",
+  "address_city": "Kolkata",
+  "address_pincode": "700001",
+  "skills": ["NodeJS", "CAP", "HANA"]
+}
+
+
+###
+GET http://localhost:4004/odata/v4/hr/Employees
+
+###
+GET http://localhost:4004/odata/v4/hr/Employees?$filter=salary lt 40000
+
+###
+GET http://localhost:4004/odata/v4/hr/HighSalaryEmployees
+
+###
+PUT http://localhost:4004/odata/v4/hr/Employees(1)
+Content-Type: application/json
+
+{
+  "empID": 1,
+  "name": "Spandan Updated",
+  "email": "spandan@gmail.com",
+  "salary": 75000 ,
+  "age": 26,
+
+  "address_street": "Park Street",
+  "address_city": "Kolkata",
+  "address_pincode": "700016",
+
+  "skills": ["CAP", "HANA"],
+  "isActive": true
+}
+
+
+###
+PATCH http://localhost:4004/odata/v4/hr/Employees(1)
+Content-Type: application/json
+
+{
+  "salary": 80000,
+  "address_city": "Mumbai"
+}
+
+###
+DELETE  http://localhost:4004/odata/v4/hr/Employees(1)
+
+
+
+

@@ -1,0 +1,22 @@
+POST http://localhost:4004/odata/v4/employee/Employees
+Content-Type: application/json
+
+{
+  "ID": 1,
+  "Employee Name": "Spandan",
+  "Email Address": "spandan@gmail.com",
+  "Joining Date": "2024-01-15",
+  "Is Active": true
+}
+
+###
+POST http://localhost:4004/odata/v4/employee/Company%20Manager
+Content-Type: application/json
+
+{
+    "Name":"Narendra Gandhi",
+    "Number of Employees":20
+}
+
+###
+GET http://localhost:4004/odata/v4/employee/Company%20Manager

@@ -39,7 +39,7 @@ entity Features : cuid,managed {
 }
 
 /* m->m (joining) */
-entity CarFeatures {
+entity CarFeatures :cuid,managed {
   car     : Association to Cars;
   feature : Association to Features;
 }

@@ -1,0 +1,71 @@
+GET http://localhost:4004/odata/v4/library/Books
+
+
+###
+POST  http://localhost:4004/odata/v4/library/Books
+Content-Type: application/json
+
+{
+    "title": "CAP Guide",
+  "stock": 10,
+  "price": 500
+}
+
+###
+POST http://localhost:4004/odata/v4/library/placeOrder
+Content-Type: application/json
+
+{
+    "bookID": "728d20de-a82f-4f49-9f01-8ee102b918fe",
+    "quantity": 2
+}
+
+
+###
+
+GET http://localhost:4004/odata/v4/library/Orders
+
+###
+
+POST http://localhost:4004/odata/v4/library/Authors
+Content-Type: application/json
+
+{
+  "name": "Martin Fowler",
+  "email": "martin@gmail.com"
+}
+
+###
+
+GET http://localhost:4004/odata/v4/library/Authors?$expand=books
+
+###
+
+DELETE http://localhost:4004/odata/v4/library/Books('1de1ae17-25e5-4c33-905e-de41f757056f')
+
+
+
+###inner join
+
+GET http://localhost:4004/odata/v4/library/innerJoinExample()
+
+###Left join
+
+GET http://localhost:4004/odata/v4/library/leftJoinExample()
+
+###Right join
+GET http://localhost:4004/odata/v4/library/rightJoinExample()
+
+
+###Full Join
+GET http://localhost:4004/odata/v4/library/fullJoinExample()
+
+###grp by
+GET http://localhost:4004/odata/v4/library/groupByExample()
+
+###order by 
+
+GET  http://localhost:4004/odata/v4/library/orderByExample()
+
+###join+order by + grp by
+GET  http://localhost:4004/odata/v4/library/revenueReport()

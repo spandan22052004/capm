@@ -54,6 +54,6 @@ GET http://localhost:4004/odata/v4/car/Cars?$expand=carFeatures($expand=feature)
 
 
 ###
-DELETE http://localhost:4004/odata/v4/car/Owners(a2d139df-d696-4631-bf25-e2b71f0780ae)
+DELETE http://localhost:4004/odata/v4/car/Owners(ba6c1c14-2d53-441c-b655-655b8d620656)
 
 

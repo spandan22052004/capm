@@ -1,3 +1,4 @@
+###
 GET http://localhost:4004/odata/v4/book/Books
 
 
@@ -20,14 +21,14 @@ GET http://localhost:4004/odata/v4/book/totalBooks
 
 
 ###
-POST http://localhost:4004/odata/v4/book/BooksExp(19771761-d5d6-4d0b-81c7-b2abdf3772b1)/applyDiscount
+POST http://localhost:4004/odata/v4/book/BooksExp(157a7083-31d8-4854-9173-2df8f3ba98bb)/applyDiscount
 Content-Type: application/json
 
 {
-    "percent":59
+    "percent":10
 }
 
 
 ###
 
-GET http://localhost:4004/odata/v4/book/BooksExp(19771761-d5d6-4d0b-81c7-b2abdf3772b1)/isExpensive()
+GET http://localhost:4004/odata/v4/book/BooksExp(157a7083-31d8-4854-9173-2df8f3ba98bb)/isExpensive()
