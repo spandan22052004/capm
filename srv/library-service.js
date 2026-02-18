@@ -6,7 +6,7 @@ module.exports = srv => {
 
     srv.before('CREATE', 'Books', async (req) => {
         const { stock, price } = req.data;
-
+ //kqmdlkqmd
         if (stock < 0) {
             req.error(400, 'Stock cannot be negative');
         }
