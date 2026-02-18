@@ -1,5 +1,21 @@
 {
-  "scopes": [],
-  "attributes": [],
-  "role-templates": []
+  "xsappname": "project3-${org}-${space}",
+  "tenant-mode": "dedicated",
+
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Read",
+      "description": "Read data"
+    }
+  ],
+
+  "role-templates": [
+    {
+      "name": "Read",
+      "description": "Read access",
+      "scope-references": [
+        "$XSAPPNAME.Read"
+      ]
+    }
+  ]
 }
